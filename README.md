@@ -9,7 +9,11 @@ Actualmente, la compañía trabaja con una infraestructura informática sin prev
 
 | Parte interesada | Interés o necesidad |
 | --- | --- |
-| | |
+| **Dirección / Gerencia** | Mejorar la productividad de la empresa, garantizar la continuidad del negocio y controlar que la inversión se ajuste al presupuesto disponible. |
+| **Equipo de diseño y producción** | Disponer de puestos de trabajo rápidos, fluidos y fiables para trabajar con archivos pesados sin bloqueos ni esperas innecesarias. |
+| **Departamento administrativo** | Contar con un sistema estable y seguro para gestionar la facturación, los contratos y la documentación interna sin interrupciones. |
+| **Clientes de la empresa** | Recibir sus encargos en los plazos acordados y tener la seguridad de que sus archivos y datos confidenciales están protegidos. |
+| **Equipo técnico / Responsable del proyecto** | Contar con información clara sobre los requerimientos, acceder a las instalaciones sin trabas y cumplir con los plazos establecidos. |
 
 ## 3. Problemas y necesidades
 

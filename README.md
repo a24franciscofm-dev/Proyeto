@@ -19,7 +19,12 @@ Actualmente, la compañía trabaja con una infraestructura informática sin prev
 
 | Problema | Necesidad |
 | --- | --- |
-| | |
+| **Equipos de trabajo lentos y obsoletos** que dificultan la edición de archivos gráficos de gran tamaño. | Renovar el parque informático por puestos de trabajo con capacidad suficiente para las tareas diarias de cada departamento. |
+| **Almacenamiento disperso y poco ágil**, con dificultades para compartir archivos pesados entre compañeros o trabajar a distancia. | Implantar un sistema centralizado de almacenamiento y colaboración que facilite el acceso ordenado y seguro a la información. |
+| **Riesgo de pérdida de datos** por la ausencia de copias de seguridad automatizadas y periódicas. | Establecer un sistema de respaldo automático y fiable que permita recuperar la información ante cualquier fallo técnico o humano. |
+| **Vulnerabilidad en la seguridad informática**, con sistemas desactualizados y sin control de accesos adecuado. | Reforzar la protección de la red, los equipos y los datos mediante políticas básicas de seguridad y control de usuarios. |
+| **Red local inestable o saturada** al transferir archivos pesados simultáneamente entre varios puestos. | Adecuar la infraestructura de red interna para garantizar una conectividad estable y rápida en toda la oficina. |
+
 
 ## 4. Objetivos
 
